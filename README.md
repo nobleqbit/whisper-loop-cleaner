@@ -15,7 +15,7 @@ That example is real. A 51-minute meeting came back from `whisper large-v3` with
 - Works with **Whisper JSON** (openai-whisper, mlx-whisper, or any JSON with a `segments` list), **SRT** and **WebVTT**.
 - When you clean a JSON file, the `.txt`, `.srt`, `.vtt` and `.tsv` files next to it with the same name are rewritten from the cleaned segments, so all formats match.
 - Keeps a `.orig` copy of every file it changes (turn off with `--no-backup`).
-- One file, standard library only, Python 3.9+.
+- One file, standard library only, Python 3.10+.
 
 ## Install
 

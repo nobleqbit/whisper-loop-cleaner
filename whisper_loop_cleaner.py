@@ -14,7 +14,7 @@ with a "segments" list), SRT and WebVTT. When cleaning a JSON file, sibling
 .txt/.srt/.vtt/.tsv files with the same name are rewritten from the cleaned
 segments so every format agrees.
 
-Standard library only. Python 3.9+.
+Standard library only. Python 3.10+.
 """
 import argparse
 import json
